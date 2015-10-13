@@ -1,6 +1,6 @@
 Here is a list of requirements:
 
-|Krav|Uppgift|Status|
+|Requirement|Assignment|Status|
 |----|-------|------|
 |1-Post|A logged in user shall be able to post a status. Text only. The name of the one who posted it shall also be shown. The post shall be saved in the database and after 1 week be deleted automatically.|---|
 |2-A more shinier post|When making a post an option to upload a picture should be available. The pictures should also be deleted after 1 weeks time, the same time as it's post.|---|
