@@ -9,4 +9,8 @@ Here is a list of test cases:
 |5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Not tested yet|
 |6-Upvote test|A user can only upvote or downvote a post ONCE.|Not tested yet|
 
-Here will a list be of test executions and their results.
+Here will a list of test reports be and their results.
+
+|Test report|Description|Status|
+|----|-------|------|
+|1-The awkward moment|So as I was finishing up for the day, just git commited and pushed, I was describing what you could do in my application to a friend, and as I came to the part of writing a post I realised that I forgot to stirp the text of HTML-tags, therefore you could literally write a script in the textarea that could wipe out the db or make the entire site crash. Luckily my friends left me some reminders for me by filling the post wall with <style> tags to make it all pink and linking in images/ gifs of spiders and cats. Will be first thing I fix towmorrow.|Chaos|
