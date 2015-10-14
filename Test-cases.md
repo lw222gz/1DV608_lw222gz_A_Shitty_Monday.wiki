@@ -1,6 +1,6 @@
 Here is a list of test cases:
 
-|Test|How to test|Status|
+|Testcases|How to test|Status|
 |----|-------|------|
 |1-View posts|All the current posts in the database are shown to an inlogged user. Can be tested by viewing current data in the database and see if all posts are there.|Passed|
 |2-Can create a post|A created post should show up on the main page when submitting it.|Not tested yet|
@@ -11,7 +11,7 @@ Here is a list of test cases:
 
 Here will a list of test reports be and their results.
 
-|Test report|Description|Status|Date of report|
+|Test reports|Description|Status|Date of report|
 |-----------|-----------|------|--------------|
 |1-The awkward moment|So as I was finishing up for the day, just git commited and pushed, I was describing what you could do in my application to a friend, and as I came to the part of writing a post I realised that I forgot to stirp the text of HTML-tags, therefore you could literally write a script in the textarea that could wipe out the db or make the entire site crash. Luckily my friends left me some reminders for me by filling the post wall with style-tags to make it all pink and linking in images/ gifs of spiders and cats. Will be first thing I fix towmorrow.|Chaos|13/10-15|
 |2-(UPDATE)The awkward moment|This is now fixed. I do the strip_tags on all given data.|Passed|14/10-15|
