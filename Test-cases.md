@@ -9,7 +9,7 @@ Here is a list of test cases:
 |5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Not tested yet|
 |6-Upvote test|A user can only upvote or downvote a post ONCE.|Not tested yet|
 
-Here will a list of test reports be and their results.
+Here is a list of test reports be and their results.
 
 |Test reports|Description|Status|Date of report|
 |-----------|-----------|------|--------------|
